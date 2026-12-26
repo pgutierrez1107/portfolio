@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Stand Studio</title>  <script type="module" crossorigin src="./assets/index-BzgVoxN5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CSA9emTd.css">
+</head>
+<body>
+<header>
+  <h1>Stand Configurator</h1>
+  <div class="header-actions">
+    <button id="generate-quote" type="button" disabled>Generate Quote</button>
+    <div class="brand"><span class="mark" aria-hidden="true">◈</span> Stand Studio</div>
+  </div>
+</header>
+<main>
+  <aside id="options-panel" aria-label="Stand options">
+    <div class="options-scroll" tabindex="0" role="region" aria-label="Configuration controls">
+      <section class="panel-section" aria-labelledby="environment-label">
+        <h2 id="environment-label">Environment</h2>
+        <div class="toggle" role="group" aria-labelledby="environment-label">
+          <button class="icon-button" id="outdoor" aria-label="Outdoor" title="Outdoor" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+          <button class="icon-button" id="indoor" aria-label="Indoor" title="Indoor" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v11h14V10m-9 11v-6h4v6"/></svg></button>
+        </div>
+        <div id="tent-controls">
+          <div id="tent-type-label">Tent type</div>
+          <div id="tent-types" role="group" aria-labelledby="tent-type-label"></div>
+          <div id="tent-options" hidden>
+            <label for="tent-size">Size</label><select id="tent-size"></select>
+            <label for="tent-ballast">Ballast</label><select id="tent-ballast"></select>
+            <small id="ballast-dimensions" hidden></small>
+            <label id="canopy-label">Canopy colour</label>
+            <div id="canopy-colors" role="group" aria-labelledby="canopy-label"></div>
+            <small id="ballast-note" hidden>Ballast is shown for illustration. Confirm anchoring requirements with the supplier.</small>
+          </div>
+        </div>
+      </section>
+      <section class="panel-section" aria-labelledby="catalogue-label">
+        <h2 id="catalogue-label">Catalogue</h2>
+        <div id="catalog"></div>
+      </section>
+      <section class="panel-section" id="inspector" aria-labelledby="properties-label">
+        <h2 id="properties-label">Properties</h2>
+        <div id="properties"></div>
+      </section>
+    </div>
+    <p id="status" role="status"></p>
+  </aside>
+  <section id="stage" aria-label="3D stand view">
+    <div class="view-tools" role="group" aria-label="Camera view">
+      <button class="icon-button" id="perspective" aria-pressed="true" aria-label="Perspective view" title="Perspective view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Zm0 9 8-4.5M12 12 4 7.5M12 12v9"/></svg></button>
+      <button class="icon-button" id="top" aria-pressed="false" aria-label="Top view" title="Top view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 11h16m-8 0v9"/></svg></button>
+      <button class="icon-button" id="reset-camera" aria-label="Reset camera" title="Reset camera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H5a2 2 0 0 0-2 2v4m12-6h4a2 2 0 0 1 2 2v4m0 6v4a2 2 0 0 1-2 2h-4m-6 0H5a2 2 0 0 1-2-2v-4m6-2 3-3 3 3m-5-1v4h4v-4"/></svg></button>
+    </div>
+    <div class="stage-footer">
+      <div class="hint">Drag an item to move it. Drag the background to orbit. Scroll to zoom.</div>
+      <div class="stage-size" aria-live="polite" aria-atomic="true">
+        <p class="size" id="size"></p>
+        <p class="size" id="tent-footprint" hidden></p>
+      </div>
+    </div>
+  </section>
+  <aside id="stand-panel" aria-labelledby="pieces-label">
+    <h2 id="pieces-label">In the stand <span id="count">0</span></h2>
+    <ul id="pieces" role="list" aria-labelledby="pieces-label" tabindex="0"></ul>
+  </aside>
+</main>
+</body></html>

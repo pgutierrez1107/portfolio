@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pedro Gutierrez, senior software developer based in Barrie, Ontario. Professional experience and projects.">
+  <title>Pedro Gutierrez | Senior Software Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="profile.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="identity" href="#profile"><span class="monogram" aria-hidden="true">PG</span> Pedro Gutierrez</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#experience" data-copy="experience">Experience</a>
+        <a href="#projects" data-copy="projects">Projects</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language">
+        <button type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button>
+        <button type="button" data-language="es" aria-pressed="false" aria-label="Español">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="profile card" id="profile" aria-labelledby="page-title">
+      <div class="profile-cover"></div>
+      <div class="profile-content">
+        <div class="profile-initials" aria-hidden="true">PG</div>
+        <h1 id="page-title">Pedro Gutierrez</h1>
+        <p class="role" data-copy="role">Senior Software Developer</p>
+        <p class="location" data-copy="location">Barrie, Ontario, Canada</p>
+        <div class="profile-actions">
+          <a class="primary" href="https://www.linkedin.com/in/pgutierrez1107/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="#projects" data-copy="viewProjects">View projects</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card section" aria-labelledby="about-heading">
+      <h2 id="about-heading" data-copy="about">About</h2>
+      <p data-copy="summary">I build .NET applications, APIs and integrations for business systems, with a focus on product configuration and data-driven workflows.</p>
+    </section>
+
+    <div class="resume-grid">
+      <section class="card section" id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading" data-copy="experience">Experience</h2>
+        <div id="roles" class="roles"></div>
+      </section>
+      <div class="resume-aside">
+        <section class="card section" aria-labelledby="skills-heading">
+          <h2 id="skills-heading" data-copy="skills">Technical skills</h2>
+          <dl id="skills" class="skills"></dl>
+        </section>
+        <section class="card section" aria-labelledby="education-heading">
+          <h2 id="education-heading" data-copy="education">Education and training</h2>
+          <div id="education" class="education"></div>
+        </section>
+      </div>
+    </div>
+
+    <section class="card section projects-section" id="projects" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <h2 id="projects-heading" data-copy="projects">Projects</h2>
+        <div class="carousel-controls" hidden>
+          <button type="button" id="previous" data-copy="previous">Previous</button>
+          <button type="button" id="next" data-copy="next">Next</button>
+        </div>
+      </div>
+      <div class="project-carousel" id="project-carousel">
+        <article class="project">
+          <a class="project-image" href="./stand-studio.html" aria-label="Open Stand Studio">
+            <img src="stand-studio.jpg" width="960" height="600" alt="3D preview of a canopy and furniture in Stand Studio" data-image-alt>
+          </a>
+          <div class="project-copy">
+            <p class="category" data-copy="category">3D stand configurator</p>
+            <h3>Stand Studio</h3>
+            <p data-copy="projectDescription">Design a trade show stand with canopies, furniture and accessories. Arrange the layout in 3D and download a PDF quote.</p>
+            <a class="primary" href="./stand-studio.html" data-copy="openProject">Open Stand Studio</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
